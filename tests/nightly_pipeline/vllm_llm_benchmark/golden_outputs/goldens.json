@@ -62,6 +62,68 @@
         "config_fp": "2a69b7a5",
         "gen_len": 1024,
         "timestamp": "2026-11-20T07:40:06.703866+00:00"
+      },
+      "openai_gpt-oss-20b_gl4096_2677da85_fcdbf0610c6d317a": {
+        "identity": {
+          "model": "openai/gpt-oss-20b",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/llm_inputs.jsonl",
+          "dataset_sha256": "8022bbce365a9330ed5a7c4cabc567c46b6486c3d7d231af35bd662b6c117e8a",
+          "reference_inputs_sha256": "271d4bd5f4fe5b497d2366a8759fb29f451f5496cb96247f01cc7df00907f8f7",
+          "prompts": [
+            "Explain TCP in one short sentence."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": true,
+            "max_new_tokens": 4096,
+            "skip_chat_template": false
+          }
+        },
+        "model": "openai/gpt-oss-20b",
+        "prompts": [
+          "Explain TCP in one short sentence."
+        ],
+        "generated_texts": [
+          "analysisThe user asks: \"Explain TCP in one short sentence.\" They want a concise explanation. So answer: \"TCP is a reliable, connection-oriented protocol that ensures ordered, error-checked delivery of data between applications.\" That is short. Maybe even shorter: \"TCP is a reliable, connection-oriented transport protocol that guarantees ordered, error-free data delivery.\" That is one sentence. Let's produce that.assistantfinalTCP is a reliable, connection\u2011oriented transport protocol that guarantees ordered, error\u2011checked delivery of data between applications."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.bfloat16",
+        "config_fp": "2677da85",
+        "gen_len": 4096,
+        "timestamp": "2026-11-26T15:08:48.051686+00:00"
+      },
+      "openai_gpt-oss-20b_gl4096_2677da85_0f4fe07ae0eb68bb": {
+        "identity": {
+          "model": "openai/gpt-oss-20b",
+          "endpoint": "/v1/completions",
+          "dataset_name": "custom",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/llm_inputs.jsonl",
+          "dataset_sha256": "8022bbce365a9330ed5a7c4cabc567c46b6486c3d7d231af35bd662b6c117e8a",
+          "reference_inputs_sha256": "271d4bd5f4fe5b497d2366a8759fb29f451f5496cb96247f01cc7df00907f8f7",
+          "prompts": [
+            "Explain TCP in one short sentence."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": true,
+            "max_new_tokens": 4096,
+            "skip_chat_template": false
+          }
+        },
+        "model": "openai/gpt-oss-20b",
+        "prompts": [
+          "Explain TCP in one short sentence."
+        ],
+        "generated_texts": [
+          "analysisThe user asks: \"Explain TCP in one short sentence.\" They want a concise explanation. So answer: \"TCP is a reliable, ordered, connection-oriented protocol that ensures data is delivered correctly between hosts.\" That is short. Maybe: \"TCP is a connection-oriented protocol that guarantees reliable, ordered delivery of data between devices.\" That is short. Let's produce that.assistantfinalTCP is a connection\u2011oriented protocol that guarantees reliable, ordered delivery of data between hosts."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.bfloat16",
+        "config_fp": "2677da85",
+        "gen_len": 4096,
+        "timestamp": "2026-11-29T04:39:44.567556+00:00"
       }
     },
     "Qwen/Qwen3-30B-A3B-Instruct-2507": {
@@ -543,6 +605,68 @@
         "config_fp": "418f31fe",
         "gen_len": 256,
         "timestamp": "2026-11-23T05:17:12.875412+00:00"
+      },
+      "Qwen_Qwen3.6-27B_gl1024_d14292df_a6fa57af7b1cfa86": {
+        "identity": {
+          "model": "Qwen/Qwen3.6-27B",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 1024
+          }
+        },
+        "model": "Qwen/Qwen3.6-27B",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "The user wants a detailed description of the provided image.\n\n1.  **Subject:** The main subject is a vintage Volkswagen Beetle.\n    *   **Color:** It's a two-tone paint job. The main body is a light, minty turquoise or seafoam green. There's a white stripe running horizontally along the side, separating the upper and lower sections.\n    *   **Condition:** It looks well-maintained but clearly vintage. The paint has a slightly matte or satin finish, not super glossy.\n    *   **Details:**\n        *   Chrome hubcaps on the wheels.\n        *   Black tires.\n        *   Chrome bumpers (front and rear visible).\n        *   Side mirror (small, chrome).\n        *   Door handle (chrome).\n        *   Fuel cap on the rear fender.\n        *   Running board (black strip) along the bottom.\n        *   Windows are tinted or dark.\n\n2.  **Background/Setting:**\n    *   **Wall:** A textured, yellow/ochre stucco wall. It looks old and weathered.\n    *   **Doors/Windows:**\n        *   To the left (behind the car's roof): A small, dark wooden window or door with arched panels. It's set into a rougher, greyish stone or concrete frame.\n        *   To the right (behind the car's front): A large, tall wooden door. It's dark brown wood with vertical planks. It has a white painted frame around it.\n    *   **Ground:** The car is parked on a paved street. The pavement consists of grey rectangular stones or pavers.\n    *   **Top edge:** There's a glimpse of a darker wall or roofline above the yellow wall, and some green foliage (leaves) in the very top right corner.\n\n3.  **Lighting/Atmosphere:**\n    *   The lighting seems natural, likely daylight. Shadows are soft, suggesting maybe overcast or indirect sunlight.\n    *   The overall vibe is nostalgic, tropical, or perhaps Latin American (given the architecture and the classic Beetle).\n\n4.  **Structure of the Description:**\n    *   Start with the main subject (the car).\n    *   Describe the car's features (color, model, details).\n    *   Move to the background (the wall, doors).\n    *   Describe the ground/surface.\n    *   Conclude with the overall mood/style.\n\n5.  **Drafting the description (mental or rough notes):**\n    *   *Car:* Classic VW Beetle. Mint green and white. Two-tone. Chrome wheels. Parked sideways.\n    *   *Wall:* Yellow stucco. Old looking.\n    *   *Doors:* One small wooden window/door behind the roof. One big wooden door behind the front. White frame on the big door.\n    *   *Street:* Grey stone pavers.\n\n6.  **Refining the description:** (Self-Correction during drafting)\n    *   Make sure to mention the specific shade of green (mint/seafoam).\n    *   Note the \"running board\" or side step.\n    *   Clarify the position of the car (profile view).\n\n7.  **Final Polish:** (This matches the generated output)\n    *   \"A side-profile view of a classic Volkswagen Beetle...\"\n    *   \"The car features a distinctive two-tone paint job...\"\n    *   \"Behind the car is a textured, mustard-yellow stucco wall...\"\n    *   \"The car is parked on a street paved with grey rectangular stones...\"\n\nThis thought process covers all visual elements and organizes them logically for the final response.\n</think>\n\nThis image captures a side-profile view of a classic Volkswagen Beetle parked on a paved street in front of a weathered building.\n\n**The Car:**\nThe vehicle is a vintage VW Beetle, likely from the 1960s or 70s. It features a distinctive two-tone paint job: the main body is a soft, minty turquoise or seafoam green, while a broad white stripe runs horizontally along the side, separating the upper and lower panels. The car has chrome hubcaps on its black tires, chrome bumpers on the front and rear, and a small chrome side mirror. A black running board runs along the bottom of the car's side. The windows appear dark or tinted.\n\n**The Background:**\nBehind the car is a textured, mustard-yellow stucco wall that shows signs of age and weathering. There are two distinct wooden features set into the wall:\n*   **Behind the car's roof:** A smaller, dark wooden window or door with arched panels, set into a rougher, greyish stone frame."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "d14292df",
+        "gen_len": 1024,
+        "timestamp": "2026-11-29T03:40:13.531187+00:00"
+      },
+      "Qwen_Qwen3.6-27B_gl1024_c63965f2_ded609c6068a31c5": {
+        "identity": {
+          "model": "Qwen/Qwen3.6-27B",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 1024,
+            "num_prompts": 1,
+            "seed": 20
+          }
+        },
+        "model": "Qwen/Qwen3.6-27B",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "The user wants a detailed description of the provided image.\n\n1.  **Subject:** The main subject is a vintage Volkswagen Beetle.\n    *   **Color:** It's a two-tone paint job. The main body is a light, minty turquoise or seafoam green. There's a white stripe running horizontally along the side, separating the upper and lower sections.\n    *   **Condition:** It looks well-maintained but clearly vintage. The paint has a slightly matte or satin finish, not super glossy.\n    *   **Details:**\n        *   Chrome hubcaps on the wheels.\n        *   Black tires.\n        *   Chrome bumpers (front and rear visible).\n        *   Side mirror (small, chrome).\n        *   Door handle (chrome).\n        *   Fuel cap on the rear fender.\n        *   Running board (black strip) along the bottom.\n        *   Windows are tinted or dark.\n\n2.  **Background/Setting:**\n    *   **Wall:** A textured, yellow/ochre stucco wall. It looks old and weathered.\n    *   **Doors/Windows:**\n        *   To the left (behind the car's roof): A small, dark wooden window or door with arched panels. It's set into a rougher, greyish stone or concrete frame.\n        *   To the right (behind the car's front): A large, tall wooden door. It's dark brown wood with vertical planks. It has a white painted frame around it.\n    *   **Ground:** The car is parked on a paved street. The pavement consists of grey rectangular stones or pavers.\n    *   **Top edge:** There's a glimpse of a darker wall or roofline above the yellow wall, and some green foliage (leaves) in the very top right corner.\n\n3.  **Lighting/Atmosphere:**\n    *   The lighting seems natural, likely daylight. Shadows are soft, suggesting maybe overcast or indirect sunlight.\n    *   The overall vibe is nostalgic, tropical, or perhaps Latin American (given the architecture and the classic Beetle).\n\n4.  **Structure of the Description:**\n    *   Start with the main subject (the car).\n    *   Describe the car's features (color, model, details).\n    *   Move to the background (the wall, doors).\n    *   Describe the ground/surface.\n    *   Conclude with the overall mood/style.\n\n5.  **Drafting the description (mental or rough notes):**\n    *   *Car:* Classic VW Beetle. Mint green and white. Two-tone. Chrome wheels. Parked sideways.\n    *   *Wall:* Yellow stucco. Old looking.\n    *   *Doors:* One small wooden window/door behind the roof. One big wooden door behind the front. White frame on the big door.\n    *   *Street:* Grey stone pavers.\n\n6.  **Refining the description:** (Self-Correction during drafting)\n    *   Make sure to mention the specific shade of green (mint/seafoam).\n    *   Note the \"running board\" or side step.\n    *   Clarify the position of the car (profile view).\n\n7.  **Final Polish:** (This matches the generated output)\n    *   \"A side-profile view of a classic Volkswagen Beetle...\"\n    *   \"The car features a distinctive two-tone paint job...\"\n    *   \"Behind the car is a textured, mustard-yellow stucco wall...\"\n    *   \"The car is parked on a street paved with grey rectangular stones...\"\n\nThis thought process covers all visual elements and organizes them logically for the final response.\n</think>\n\nThis image captures a side-profile view of a classic Volkswagen Beetle parked on a paved street in front of a weathered building.\n\n**The Car:**\nThe vehicle is a vintage VW Beetle, likely from the 1960s or 70s. It features a distinctive two-tone paint job: the main body is a soft, minty turquoise or seafoam green, while a broad white stripe runs horizontally along the side, separating the upper and lower panels. The car has chrome hubcaps on its black tires, chrome bumpers on the front and rear, and a small chrome side mirror. A black running board runs along the bottom of the car's side. The windows appear dark or tinted.\n\n**The Background:**\nBehind the car is a textured, mustard-yellow stucco wall that shows signs of age and weathering. There are two distinct wooden features set into the wall:\n*   **Behind the car's roof:** A smaller, dark wooden window or door with arched panels, set into a rougher, greyish stone frame."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "c63965f2",
+        "gen_len": 1024,
+        "timestamp": "2026-11-29T13:22:45.131129+00:00"
       }
     },
     "Qwen/Qwen3.6-35B-A3B": {
@@ -575,6 +699,36 @@
         "config_fp": "79ed533d",
         "gen_len": 256,
         "timestamp": "2026-11-23T05:18:44.454241+00:00"
+      },
+      "Qwen_Qwen3.6-35B-A3B_gl4096_a56b6958_d9fb132a9f8f7dee": {
+        "identity": {
+          "model": "Qwen/Qwen3.6-35B-A3B",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 4096
+          }
+        },
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "The user wants a detailed description of the image.\n\n1.  **Identify the main subject:** It's a classic Volkswagen Beetle (Type 1).\n2.  **Analyze the car's appearance:**\n    *   **Color:** Two-tone paint job. The top half (roof, hood, trunk, fenders) is a bright, slightly faded turquoise or seafoam green. The bottom half (doors, lower fenders) is a lighter, minty green or pale aqua.\n    *   **Condition:** It looks well-maintained but has some signs of age (slight rust or wear on the bumper, tires look a bit worn).\n    *   **Details:** Chrome bumpers, chrome hubcaps with VW logos, black side trim, black tires with white walls (or just dirty sidewalls), side mirrors (one visible on the driver's side), door handles.\n    *   **Orientation:** Side profile, facing left.\n\n3.  **Analyze the background:**\n    *   **Wall:** A textured, stucco wall painted a warm yellow/ochre color. It looks weathered, with some peeling paint near the top.\n    *   **Doors/Windows:**\n        *   To the left (behind the car's rear): A small, dark wooden window or door with two arched panels. It's set into a rougher, grey concrete frame.\n        *   To the right (behind the car's front): A larger, tall wooden door. It's dark brown wood with vertical planks. It has a white frame around it.\n    *   **Top of wall:** There's a glimpse of a roofline or another structure above the yellow wall, looking like concrete. Some green foliage is visible at the very top edge.\n\n4.  **Analyze the foreground:**\n    *   **Ground:** A paved street or sidewalk made of grey rectangular stones or bricks. It looks clean but slightly dusty.\n    *   **Curb:** There's a curb separating the street from the wall area.\n\n5.  **Lighting and Atmosphere:**\n    *   **Light:** Natural daylight. Shadows are cast underneath the car, suggesting the sun is high but perhaps slightly to the right (shadows fall left/under). The light is warm, enhancing the yellow wall.\n    *   **Vibe:** Nostalgic, tropical, perhaps Latin American (Cuba comes to mind given the car and architecture).\n\n6.  **Structure the description:**\n    *   **Introduction:** General overview (classic VW Beetle parked on a street).\n    *   **The Car (The Star):** Detailed breakdown of color, model, features.\n    *   **The Background:** The wall, the doors/windows.\n    *   **The Foreground/Ground:** The pavement.\n    *   **Overall Impression:** Colors, lighting, mood.\n\n7.  **Drafting the content (Iterative refinement):**\n    *   *Drafting car:* It's a VW Beetle. Two-tone green. Top is teal, bottom is light green. Chrome hubcaps.\n    *   *Refining car:* \"Classic Volkswagen Beetle,\" \"two-tone paint scheme,\" \"vibrant turquoise on the upper body,\" \"pale mint green on the lower doors and fenders.\" Mention the chrome bumpers and hubcaps.\n    *   *Drafting background:* Yellow wall. Two wooden openings. One small window, one big door.\n    *   *Refining background:* \"Weathered yellow stucco wall.\" \"Dark brown wooden door with a white frame.\" \"Smaller, recessed wooden window with arched panels.\"\n    *   *Drafting ground:* Grey brick road.\n    *   *Refining ground:* \"Paved surface with grey rectangular stones.\"\n\n8.  **Final Polish:** Ensure the tone is descriptive and objective. (Self-correction: Make sure to mention the specific orientation of the car).\n\n9.  **Final Output Generation:** (This matches the provided good response).\n</think>\n\nThis image captures a side-profile view of a classic Volkswagen Beetle parked on a paved street in front of a weathered, yellow building.\n\n**The Car:**\nThe focal point is the vintage car, which features a distinctive two-tone paint job. The upper portion of the body\u2014including the roof, hood, trunk, and upper fenders\u2014is painted a vibrant, slightly faded turquoise or seafoam green. The lower section, covering the doors and the bottom of the fenders, is a softer, pale mint green. The car has chrome bumpers front and back, chrome hubcaps with the Volkswagen logo in the center, and black side trim running along the bottom. The tires appear to be standard black rubber, and the car is facing toward the left of the frame.\n\n**The Background:**\nBehind the car is a textured stucco wall painted a warm, mustard-yellow color. The wall shows signs of age, with some peeling paint and discoloration near the top edge. There are two wooden structures set into the wall:\n1.  **Left:** Directly behind the rear of the car is a smaller, recessed wooden window or door with dark brown wood and two arched panels. It is framed by rough, grey concrete.\n2.  **Right:** Behind the front of the car is a tall, full-sized wooden door. It is made of vertical dark brown planks and is framed by a thick, white border.\n\n**The Foreground:**\nThe ground is paved with grey, rectangular stones or bricks, suggesting a sidewalk or a quiet street. The lighting is bright and natural, casting soft shadows beneath the car, indicating it is likely daytime. The overall color palette is warm and tropical, dominated by the yellows, greens, and browns."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "a56b6958",
+        "gen_len": 4096,
+        "timestamp": "2026-11-29T03:48:17.960509+00:00"
       }
     },
     "Qwen/Qwen2.5-VL-3B-Instruct": {
@@ -639,6 +793,36 @@
         "config_fp": "2cc6b810",
         "gen_len": 256,
         "timestamp": "2026-11-23T05:20:09.837125+00:00"
+      },
+      "Qwen_Qwen3-VL-2B-Instruct_gl4096_dce78edd_94d99a653703041e": {
+        "identity": {
+          "model": "Qwen/Qwen3-VL-2B-Instruct",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 4096
+          }
+        },
+        "model": "Qwen/Qwen3-VL-2B-Instruct",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "This is a detailed description of the image:\n\nThe image captures a vintage, light turquoise Volkswagen Beetle parked on a paved street in front of a weathered, yellow stucco building. The car is positioned at a slight angle, showcasing its side profile. It has a classic, rounded design with a two-tone paint job: the main body is a vibrant, minty turquoise, while the roof and the lower section of the doors are a contrasting white. The car's chrome hubcaps are visible on both wheels, which are fitted with black tires. A thin, silver-colored side skirt runs along the lower body, just above the wheel wells.\n\nThe vehicle is parked on a gray, paved surface made of rectangular stone tiles. Behind the car, the building's facade is a warm, yellowish-beige color. It features two wooden doors. The door on the left is a double door with two arched, dark brown panels. The door on the right is a single, solid brown wooden door with a simple, rectangular frame. The entire scene is illuminated by bright, natural daylight, which casts soft shadows and highlights the car's glossy paint and the texture of the building's wall. The top of the image shows a dark green, leafy tree, suggesting the photo was taken in a sunny, outdoor setting."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "dce78edd",
+        "gen_len": 4096,
+        "timestamp": "2026-11-26T21:13:15.810072+00:00"
       }
     },
     "Qwen/Qwen3-VL-30B-A3B-Instruct": {
@@ -671,6 +855,36 @@
         "config_fp": "51eb7d25",
         "gen_len": 256,
         "timestamp": "2026-11-23T05:22:26.894417+00:00"
+      },
+      "Qwen_Qwen3-VL-30B-A3B-Instruct_gl4096_7e47ce9f_d40627e3b56b3bef": {
+        "identity": {
+          "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 4096
+          }
+        },
+        "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "This is a detailed description of the image provided.\n\nThe image captures a classic, light turquoise Volkswagen Beetle parked on a paved street, viewed from the side. The car is the central focus of the composition, positioned in the foreground and occupying a significant portion of the frame.\n\n**The Car:**\n- **Model and Color:** The vehicle is a vintage Volkswagen Beetle, recognizable by its iconic rounded body shape. It is painted a vibrant, light turquoise or mint green color, which appears to be a two-tone finish. The lower section of the car, including the fenders and wheel arches, is a slightly darker shade of green, while the main body panels are a lighter, brighter turquoise.\n- **Condition and Details:** The car appears to be in good condition, with a glossy finish that reflects the surrounding light. It features chrome hubcaps with a distinctive VW logo in the center, and the tires are black with visible treads. A black side mirror is mounted on the driver's door. The windows are dark-tinted, obscuring the interior. A thin, black side skirt runs along the bottom of the car's body.\n\n**The Background and Setting:**\n- **Building:** The Beetle is parked in front of a weathered, yellow stucco wall of a building. The wall shows signs of age, with some discoloration and a slightly rough texture. The warm, yellowish hue of the wall contrasts with the cool color of the car.\n- **Doors:** Two wooden doors are visible in the wall. To the left of the car, there is a smaller, arched wooden door with two panels, each featuring a curved top. To the right, a larger, rectangular wooden door with vertical planks is set within a white-painted frame. Both doors appear to be made of dark brown wood.\n- **Street and Environment:** The car is parked on a street paved with large, grey rectangular stone tiles. The lighting suggests it is a bright, sunny day, casting a soft shadow from the car onto the pavement. The overall scene evokes a sense of a warm, possibly Latin American or Mediterranean, location.\n\nThe photograph is taken from a slightly low angle, emphasizing the car's profile and its classic design against the rustic backdrop. The composition is balanced, with the car centered and the architectural elements framing it."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "7e47ce9f",
+        "gen_len": 4096,
+        "timestamp": "2026-11-26T23:57:01.587711+00:00"
       }
     },
     "google/gemma-4-E2B-it": {
@@ -703,6 +917,36 @@
         "config_fp": "577b564f",
         "gen_len": 256,
         "timestamp": "2026-11-23T06:16:44.452008+00:00"
+      },
+      "google_gemma-4-E2B-it_gl4096_004c5638_abc7df87596a360f": {
+        "identity": {
+          "model": "google/gemma-4-E2B-it",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 4096
+          }
+        },
+        "model": "google/gemma-4-E2B-it",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "This is a photograph of a vintage or classic car parked on a paved street in front of a light-colored, stucco or painted wall.\n\n**The Car:**\n*   The car is a small, two-door coupe or sedan, likely from the mid-20th century, given its rounded shape and styling.\n*   It is painted a distinctive light turquoise or mint green color.\n*   It has chrome or silver trim along the lower body, including a side molding.\n*   The wheels feature hubcaps, and the tires appear to be standard for a classic vehicle.\n*   The car is positioned facing slightly toward the right of the frame.\n\n**The Background:**\n*   The immediate background is a solid, warm, yellowish-tan or ochre-colored wall.\n*   Set into this wall is a wooden double door, which appears to be dark brown. The door frame suggests an older architectural style.\n*   Above the door, the wall meets a darker area, possibly indicating an entryway or shadow.\n*   The upper portion of the image shows some greenery (trees or foliage) against a bright sky, suggesting an outdoor setting during daylight.\n\n**The Foreground:**\n*   The car is parked on a paved surface, which looks like concrete or light-colored stone paving. The texture of the pavement is visible in the foreground.\n\n**Overall Impression:**\nThe image has a nostalgic, warm, and slightly vintage feel, highlighting the charm of the classic automobile against a simple, sunlit architectural backdrop."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "004c5638",
+        "gen_len": 4096,
+        "timestamp": "2026-11-26T21:26:50.767590+00:00"
       }
     },
     "google/gemma-4-26B-A4B-it": {
@@ -765,6 +1009,36 @@
         "config_fp": "0c164980",
         "gen_len": 256,
         "timestamp": "2026-11-23T06:20:22.072490+00:00"
+      },
+      "google_gemma-4-26B-A4B-it_gl32768_d4a66fa9_d5ac1cbf26f40d85": {
+        "identity": {
+          "model": "google/gemma-4-26B-A4B-it",
+          "endpoint": "/v1/chat/completions",
+          "dataset_name": "custom_image",
+          "dataset": "tests/nightly_pipeline/vllm_llm_benchmark/inputs/vlm_inputs.jsonl",
+          "dataset_sha256": "f950d17e24766eb5b088af87c4ab5a412a9608a7530d5de07f96a23cfda5d67e",
+          "reference_inputs_sha256": "3ba28fbe09a5ea76b678c9ef8c9bab2868abf31bb23c820226b99e46c75448df",
+          "prompts": [
+            "Describe this image in detail."
+          ],
+          "generation_parameters": {
+            "trust_remote_code": false,
+            "max_new_tokens": 32768
+          }
+        },
+        "model": "google/gemma-4-26B-A4B-it",
+        "prompts": [
+          "Describe this image in detail."
+        ],
+        "generated_texts": [
+          "A side-profile, eye-level shot shows a vintage, light teal Volkswagen Beetle parked on a gray, paved street in front of a tan, textured wall with two wooden doors. The car is the central focus, facing right. It has a rounded, aerodynamic shape with a large, curved windshield and two side windows. The car's body is a light teal color, with a slightly darker shade of teal on the lower part of the doors. The wheels are silver with chrome hubcaps. The car's headlights are not visible, but the front bumper is a dark color. The wall behind the car is a light tan color with a rough, textured surface. There are two wooden doors in the wall. The door on the left is smaller and has two arched panels. The door on the right is larger and has a single, large panel. The ground is a gray, paved street with a slight texture. The lighting is bright and even, suggesting it is daytime. The overall mood of the image is nostalgic and peaceful."
+        ],
+        "is_encoder_decoder": false,
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "config_fp": "d4a66fa9",
+        "gen_len": 32768,
+        "timestamp": "2026-11-29T04:07:42.618634+00:00"
       }
     }
   },
