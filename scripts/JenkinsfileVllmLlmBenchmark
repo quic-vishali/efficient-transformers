@@ -219,7 +219,7 @@ pipeline {
         booleanParam(name: 'LATEST_MODELS_ONLY', defaultValue: true, description: 'Restrict runs to the curated LATEST_MODELS list (models >70B are always skipped regardless of this flag)')
         booleanParam(name: 'CLEAN_WORKSPACE_AFTER_RUN', defaultValue: false, description: 'Delete the Jenkins workspace after the build finishes (does not affect the persistent HF/results caches under ${HOME}/.cache)')
         string(name: 'COMPARE_BUILD_NUMBER', defaultValue: '', description: 'Build number to compare in the report. Empty = compare with the previous build.')
-        string(name: 'EMAIL_RECIPIENTS', defaultValue: 'vishsent@qti.qualcomm.com,cloud.ml@qti.qualcomm.com', description: 'Email recipients for benchmark report (comma-separated). Empty = no email sent.')
+        string(name: 'EMAIL_RECIPIENTS', defaultValue: 'vishsent@qti.qualcomm.com,cloud.ml@qti.qualcomm.com,qranium.sit.ci.team@qti.qualcomm.com', description: 'Email recipients for benchmark report (comma-separated). Empty = no email sent.')
     }
 
     environment {
